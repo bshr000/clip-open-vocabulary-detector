@@ -1,0 +1,33 @@
+runtime:
+  device: auto
+  output_dir: outputs
+  save_json: true
+  save_vis: true
+
+detector:
+  name: fasterrcnn_resnet50_fpn_v2
+  proposal_score_thresh: 0.35
+  max_proposals: 30
+
+clip:
+  model_name: ViT-B-32
+  pretrained: openai
+  prompt_template: "a photo of a {}"
+  batch_size: 16
+
+postprocess:
+  score_combine_alpha: 0.35
+  final_score_thresh: 0.40
+  nms_iou_thresh: 0.45
+
+visualization:
+  line_width: 3
+  font_size: 16
+
+demo:
+  class_names:
+    - person
+    - car
+    - bus
+    - dog
+    - bicycle

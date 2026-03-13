@@ -1,0 +1,7 @@
+torch
+torchvision
+open_clip_torch
+Pillow
+PyYAML
+tqdm
+# python scripts/infer_image.py --image demo_images/street.jpg --classes "person,car,bus,bicycle,dog"
